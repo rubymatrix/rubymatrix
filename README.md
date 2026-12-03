@@ -30,7 +30,7 @@ Through [Final Fantasy on Anything](https://github.com/ff-on-anything), I recomp
   <a href="https://github.com/rubymatrix/Crystal-FFXI-Server"><b>Crystal FFXI Server</b></a> · PS2-compatible fork of <a href="https://github.com/phoenixffxi/Phoenix">Phoenix XI</a>, targeting the 2009/2010 era of the game
 </p>
 
-## Other recompilations
+## Other Passion Projects
 
 <p>
   <a href="https://github.com/rubymatrix/nitemare3d-hd"><img src="assets/icons/nitemare.png" width="32" height="32" align="absmiddle" alt=""></a>&nbsp;
