@@ -74,6 +74,6 @@ activity, with permission scoping, sandboxed execution, and secret redaction so 
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/joshuatyree/) · [FF on Anything](https://github.com/ff-on-anything)
+[LinkedIn](https://www.linkedin.com/in/joshuatyree/) · [FF on Anything](https://github.com/ff-on-anything) · [Buy me a Ko-Fi](https://ko-fi.com/joshdevs)
 
 <sub>FINAL FANTASY is a registered trademark of Square Enix Holdings Co., Ltd. These are fan projects, not affiliated with or endorsed by Square Enix. Bring your own game data.</sub>
